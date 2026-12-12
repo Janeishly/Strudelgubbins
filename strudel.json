@@ -2,7 +2,7 @@
   "_base": "https://raw.githubusercontent.com/Janeishly/Strudelgubbins/main/",
   "alert": ["alert.mp3"],
   "angelvoice": ["angelvoice.mp3"], 
-"anthemsnippet": ["anthemsnippet.mp3"],
+  "anthemsnippet": ["anthemsnippet.mp3"],
   "beacon": ["beacon.mp3"],
   "beaconfull": ["beaconfull.mp3"],
   "bummer": ["bummer.mp3"],
@@ -26,6 +26,7 @@
   "planet": ["planet.mp3"],
   "question": ["question.mp3"],
   "rings": ["rings.mp3"],
+  "scotty": ["scotty.mp3"],
   "shuttle": ["shuttle.mp3"],
   "silenced": ["silenced.mp3"],
   "specifyparameters": ["specifyparameters.mp3"],
@@ -40,7 +41,6 @@
   "unabletocomply": ["unabletocomply.mp3"],
   "ushag": ["ushag.mp3"],
   "warpcollapse": ["warpcollapse.mp3"],
-  "scotty": ["scotty.mp3"],
   "weare": ["weare.mp3"],
   "whistle": ["whistle.mp3"]
 
